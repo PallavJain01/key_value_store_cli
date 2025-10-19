@@ -1,0 +1,13 @@
+{
+  "total_count": 2,
+  "store": [
+    {
+      "key": "mytestkey",
+      "value": "mytestvalue"
+    },
+    {
+      "key": "anotherkey",
+      "value": "anothervlaue"
+    }
+  ]
+}
